@@ -1,7 +1,7 @@
 # Handwritten Digit Classification with a Feedforward Neural Network
 
-Author: El Brewster
-Framework: Tensorflow/Keras
+- Author: El Brewster
+- Framework: Tensorflow/Keras
 
 ---
 
