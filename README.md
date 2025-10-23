@@ -1,4 +1,4 @@
-# Handwritten Digit Classification with a Feedforward Neural Network 🧠
+# 🧠 Handwritten Digit Classification with a Feedforward Neural Network 
 
 - Author: El Brewster
 - Framework: Tensorflow/Keras
